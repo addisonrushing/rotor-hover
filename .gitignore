@@ -1,0 +1,14 @@
+.DS_Store
+*Manifest.toml
+*-example/
+*.h5
+*.bson
+*.xmf
+*.vts
+*.vtp
+*.vtm
+*.pvd
+
+.julia/
+PSU_WOPWOP/
+CLAUDE.md
